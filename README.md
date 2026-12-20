@@ -1,5 +1,7 @@
 # ViewAro Drawing Inspector Open
 
+[![No Anthropic](https://img.shields.io/badge/No-Anthropic-C62828)](LICENSE)
+
 A standalone Python workbench for extracting candidate inspection dimensions from PDF and image drawings. Upload a drawing, review the OCR items and crops, correct and confirm a result, then export an Excel inspection sheet.
 
 ## Run locally
@@ -25,7 +27,12 @@ python -m pytest
 ## Changelog
 
 - 2026-12-14: First public release. Run the local OCR workbench with a synthetic drawing, review the detected dimensions, and export an inspection sheet.
+- 2026-12-20: Adopted PNAL 1.0 for original project material and the synthetic example. Earlier grants remain in effect.
 
 ## License
 
-The original code, tests and documentation in this repository are under the [MIT License](LICENSE). The synthetic drawing in `examples/DEMO001.png` is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); attribute it to ViewAro Drawing Inspector Open and indicate changes. Third-party packages and any model files they provide are not bundled here and keep their own licenses. No trademark rights are granted.
+Original project code, tests, configuration, documentation and the synthetic drawing in `examples/DEMO001.png` are offered under the [Public No-Anthropic License 1.0](LICENSE) (`LicenseRef-PNAL-1.0`). See [NOTICE](NOTICE) for scope, credits and prior grants.
+
+Eligible users may use, modify and distribute the covered material commercially under these terms. Anthropic and other Excluded Parties receive no general grant. Keep covered material out of Claude and other Restricted Tools, including through repository access, indexing or automated review. See sections 4 and 9 for narrow exceptions.
+
+Earlier MIT grants for the software and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) grants for the example drawing remain effective for the material they cover. Credit ViewAro Drawing Inspector Open for the example. Third-party packages and models keep their own licenses.

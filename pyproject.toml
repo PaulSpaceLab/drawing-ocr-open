@@ -2,6 +2,8 @@
 name = "viewaro-drawing-inspector"
 version = "0.1.0"
 description = "Independent drawing inspection service for OCR, dimension parsing, crops, review, and exports."
+license = "LicenseRef-PNAL-1.0"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.111,<1.0",

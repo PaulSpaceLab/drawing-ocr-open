@@ -1,0 +1,23 @@
+Project: ViewAro Drawing Inspector Open
+Copyright (c) 2026 Paul
+
+The following material is offered under the Public No-Anthropic
+License 1.0 (LicenseRef-PNAL-1.0). See LICENSE for the English terms.
+Coverage begins with the commit introducing this NOTICE on main,
+immediately after 62c6a3e3d119803738ec72a2f809900d1373efab.
+
+Covered material: the project's original code in app/, inspector/
+and scripts/, tests in tests/, documentation, project configuration
+and the synthetic example drawing examples/DEMO001.png.
+
+Credit ViewAro Drawing Inspector Open for the example drawing.
+Third-party dependencies and models retain their own terms. No user
+drawings, uploaded data, OCR results or brand rights are licensed here.
+
+This change updates licensing and notices only. It does not withdraw
+any independently granted permissions. See the Git history for changes.
+Earlier MIT grants for code, tests and documentation and CC BY 4.0
+grants for the synthetic example remain effective for the material
+they cover. Under CC BY 4.0, credit ViewAro Drawing Inspector Open,
+link the license and indicate changes.
+https://creativecommons.org/licenses/by/4.0/
