@@ -4,6 +4,21 @@
 
 A standalone Python workbench for extracting candidate inspection dimensions from PDF and image drawings. Upload a drawing, review the OCR items and crops, correct and confirm a result, then export an Excel inspection sheet.
 
+## From drawing to inspection sheet
+
+[![Synthetic drawing DEMO001 with a diameter and a linear dimension](examples/DEMO001.png)](examples/DEMO001.png)
+
+[Download the sample Excel sheet](examples/DEMO001.xlsx) · [Open the original drawing](examples/DEMO001.png)
+
+The local OCR run found two candidates on this synthetic drawing. The spreadsheet includes the image crop for each row. Local file paths have been removed from this copy.
+
+| Drawing text | Feature | Lower limit | Upper limit | Review |
+| --- | --- | ---: | ---: | --- |
+| DIA 10.00 +/-0.05 | Diameter | 9.95 | 10.05 | Pending |
+| 40.00 +/-0.10 | Length | 39.90 | 40.10 | Pending |
+
+Try the example below and compare the two limits with the drawing before confirming either row.
+
 ## Run locally
 
 Use Python 3.11. In a fresh virtual environment run:
